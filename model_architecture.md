@@ -24,7 +24,7 @@ Output Layer:
   ┌───────┴────────┐
   │                │
   ▼                ▼
-  Hidden Neuron 1  Hidden Neuron 2
+Hidden Neuron 1  Hidden Neuron 2
   │                 │
   └───────┬─────────┘
           │
