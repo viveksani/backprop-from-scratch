@@ -16,7 +16,7 @@ Output Layer:
 - Sigmoid Activation
 
 ## Architecture Diagram
-''' text
+```text
     x₁          x₂
      │           │
      └────┬──────┘
@@ -33,7 +33,7 @@ Output Layer:
           │
           ▼
      XOR Prediction
-'''
+```
 ## Training Process
 
 1. Forward Propagation
